@@ -1,0 +1,5 @@
+- MVVM with Clean Architecture
+- Coroutines
+- Flow
+- Retrofit
+- Dagger - Hilt
